@@ -132,22 +132,18 @@ A curated list of the best open-source automated sales tax, VAT & GST compliance
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global automated sales tax and indirect tax management software market is estimated at **$10.4 billion to $18.6 billion** (growing at a ~7%–11% CAGR, within a broader ~$19B–$24B tax management software market). The sector is **moderately concentrated at the enterprise tier**—where the top 5 vendors (such as Avalara, Vertex, and Sovos) hold roughly 31%–35% of core revenue—while remaining **heavily fragmented in the SMB and mid-market segments** due to rapid e-commerce growth, cross-border VAT/GST mandates, and demand for API-first, vertical-specific solutions.
 
-* [Stripe Tax](https://stripe.com) - Automated global sales tax, VAT, and GST calculation, nexus threshold monitoring, and one-click filing solution built directly into Stripe payments and billing.
-
-* [Avalara (AvaTax & Returns)](https://avalara.com) - Enterprise cloud tax compliance automation platform covering real-time sales/use tax calculation, VAT/GST, exemption certificate management, e-invoicing, and automated filing.
-
-* [TaxJar (Stripe)](https://taxjar.com) - Cloud sales tax automation platform providing rooftop-accurate rate calculations, economic nexus tracking, and automated state-by-state AutoFile returns.
-
-* [Vertex (Vertex O Series & Cloud)](https://vertexinc.com) - Enterprise indirect tax technology provider delivering global sales tax, VAT, and e-invoicing determination integrated across SAP, Oracle, NetSuite, and Salesforce.
-
-* [Anrok](https://anrok.com) - Global sales tax, VAT, and GST compliance platform purpose-built for SaaS, AI, and digital businesses automating nexus monitoring, calculation, registration, and remittance.
-
-* [Sovos](https://sovos.com) - Global tax compliance and regulatory reporting software automating continuous transaction controls (CTC), e-invoicing, VAT determination, and tax filings worldwide.
-
-* [Quaderno](https://quaderno.io) - Automated tax compliance platform for digital products and SaaS managing sales tax, VAT, and GST calculations, threshold alerts, and localized tax receipts.
-
-* [Sphere](https://getsphere.com) - AI-native global indirect tax engine automating VAT, GST, and sales tax registration, real-time calculation, and local filings across 100+ jurisdictions.
-
-* [Numeral](https://numeralhq.com) - White-glove sales tax compliance platform for e-commerce and SaaS automating nexus monitoring, tax registrations, real-time API calculation, and filings.
+| Platform | Description | Company Size (Valuation / Revenue) | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| [Stripe Tax](https://stripe.com) | Automated global sales tax, VAT, and GST calculation, nexus threshold monitoring, and one-click filing solution built directly into Stripe payments and billing. | ~$159B valuation (Feb 2026); ~$6.8B net revenue (FY 2025) | **0.5% per transaction** (no-code) or **$0.50 per transaction** (API); Tax Complete from **$90/month** | Free forever in **Test Mode** (sandbox only); no free live transactions |
+| [Avalara (AvaTax & Returns)](https://avalara.com) | Enterprise cloud tax compliance automation platform covering real-time sales/use tax calculation, VAT/GST, exemption certificate management, e-invoicing, and automated filing. | ~$8.4B acquisition valuation (Vista Equity); ~$789M+ revenue | **$69–$79/state/month** (~$799/state/year) for SMB tiers; $0/mo for qualifying SST states | **90-day free trial** for developers/API (capped at 5 orders & 5 invoices/min, 1,000 txns/day; excludes Managed Returns) |
+| [Vertex (Vertex O Series & Cloud)](https://vertexinc.com) | Enterprise indirect tax technology provider delivering global sales tax, VAT, and e-invoicing determination integrated across SAP, Oracle, NetSuite, and Salesforce. | ~$3.0B market cap (NASDAQ: VERX); ~$748.4M revenue (FY 2025) | **$5,000/year** (estimated entry-level implementation; custom enterprise quotes) | **No self-serve free trial**; requires scheduling a guided product demo and sales consultation |
+| [TaxJar (Stripe)](https://taxjar.com) | Cloud sales tax automation platform providing rooftop-accurate rate calculations, economic nexus tracking, and automated state-by-state AutoFile returns. | ~$850M–$900M acquisition valuation (acquired by Stripe) | **$19/month** (Starter plan, up to 200 orders/month) | **30-day free trial** (no credit card required; imports last 60 days of sales data) |
+| [Anrok](https://anrok.com) | Global sales tax, VAT, and GST compliance platform purpose-built for SaaS, AI, and digital businesses automating nexus monitoring, calculation, registration, and remittance. | ~$525M valuation (Series C, Oct 2025) | **$100/market/month** (Starter plan per state or country) | **No public free trial**; pre-sale sandbox access available upon booking a demo |
+| [Numeral](https://numeralhq.com) | White-glove sales tax compliance platform for e-commerce and SaaS automating nexus monitoring, tax registrations, real-time API calculation, and filings. | ~$350M+ valuation (Series B, Sep 2025; $157M+ total funding) | **$75/filing/month** (+ ~$150 one-time per state registration) | **Free-to-start tier** ($0/month forever for nexus study and liability monitoring) |
+| [Sovos](https://sovos.com) | Global tax compliance and regulatory reporting software automating continuous transaction controls (CTC), e-invoicing, VAT determination, and tax filings worldwide. | ~$300M+ annual revenue (PE-backed by Hg Capital) | **Custom quote-based** (modular consumption pricing by volume & jurisdictions) | **No standard free trial** for enterprise suites; personalized demos & pilots via sales (7-day trials on select niche helper tools) |
+| [Sphere](https://getsphere.com) | AI-native global indirect tax engine automating VAT, GST, and sales tax registration, real-time calculation, and local filings across 100+ jurisdictions. | ~$25M–$50M+ est. valuation ($21M Series A, Nov 2025) | **$100/region/month** (Starter plan, <10 regions, up to 50,000 txns/year) | **Free trial available** via partner integrations (e.g., Stripe App Marketplace) |
+| [Quaderno](https://quaderno.io) | Automated tax compliance platform for digital products and SaaS managing sales tax, VAT, and GST calculations, threshold alerts, and localized tax receipts. | ~$3.6M est. ARR (acquired by Visma) | **$29/month** (Hobby plan, up to 25 txns & 1 jurisdiction); $49/mo Startup | **7-day free trial** (no credit card required) |
